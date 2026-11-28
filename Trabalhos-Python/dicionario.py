@@ -1,7 +1,5 @@
-academico1 ={"nome": "Otavio", "idade": 20, "curso": "Sistemas da
-informação"}
-academico2 = {"nome": "Marcos", "idade": 20, "curso": "Engenharia
-de Software"}
+academico1 = {"nome": "Ana", "idade": 20, "curso": "Sistemas da informação"}
+academico2 = {"nome": "Maria", "idade": 22, "curso": "Engenharia de Software"}
 
 print(academico1)
 print("Nome de academico1: " + academico1["nome"])
